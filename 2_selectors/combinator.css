@@ -1,0 +1,29 @@
+nav{
+    background-color: antiquewhite;
+
+}
+.outer{
+    background-color: red;
+    height: 300px;
+    width: 500px;
+}
+.outer inner{
+    background-color: white;
+    height: 200px;
+    width: 300px;
+}
+
+.outer>h2{
+    color: blue;
+   
+}
+/*direct child selector*/
+
+nav> #logo{
+    color: aqua;
+}
+/*discendent selector*/
+.outer h1{
+
+    color: greenyellow;
+}

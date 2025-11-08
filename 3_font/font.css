@@ -1,0 +1,34 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: blue;
+    height: 250 px;
+}
+
+header>p{
+
+    color: black;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+    
+}
+main>ol>li{
+    font-weight: bold;
+    font-style: italic;
+    font-size: 18px;
+}
+section>h1{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    letter-spacing: 2px;
+    text-shadow: -2px 2px 1px wheat;
+}
+section>p{
+    text-align: justify;
+    text-transform: capitalize;
+    word-spacing: 5px;
+    text-indent: 50px;
+}

@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right,pink,white);
+
+}
+.outer>.inner{
+    width: 350px;
+    height: 400px;
+    padding: 20px 40px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: auto;
+
+
+}
+.inner>h1{
+    text-align: center;
+    text-transform: uppercase;
+   letter-spacing: 1.3px;
+   margin-bottom: 8px;
+
+}
+.inner>p{
+
+    font-size: 18px;
+    text-align: justify;
+}
+
+/*! to remove the scrollbar*/
+
+::-webkit-scrollbar{
+    display: none;
+}

@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            gap:20px;
+            background-color: gold;
+            overflow-x: scroll;
+        }
+
+        ::-webkit-scrollbar{
+            display: none;
+        }
+
+        .outer > img{
+            height: 250px;
+            transition: all 0.5s ease-in;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .outer > img:hover{
+            transform: scale(1.08);
+            border-radius: 20px;
+            box-shadow: 3px 4px 4px gray;
+        }
